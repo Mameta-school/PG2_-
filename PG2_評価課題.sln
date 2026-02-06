@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "PG2_評価課題", "PG2_評価課題.vcxproj", "{0BAC40A6-66E5-43CF-ABB8-DB729CA8BCEE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Develop|x64 = Develop|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0BAC40A6-66E5-43CF-ABB8-DB729CA8BCEE}.Debug|x64.ActiveCfg = Debug|x64
+		{0BAC40A6-66E5-43CF-ABB8-DB729CA8BCEE}.Debug|x64.Build.0 = Debug|x64
+		{0BAC40A6-66E5-43CF-ABB8-DB729CA8BCEE}.Develop|x64.ActiveCfg = Develop|x64
+		{0BAC40A6-66E5-43CF-ABB8-DB729CA8BCEE}.Develop|x64.Build.0 = Develop|x64
+		{0BAC40A6-66E5-43CF-ABB8-DB729CA8BCEE}.Release|x64.ActiveCfg = Release|x64
+		{0BAC40A6-66E5-43CF-ABB8-DB729CA8BCEE}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AD5E4E40-71DB-4FC6-A3B7-B2D555B6ECF2}
+	EndGlobalSection
+EndGlobal
